@@ -2,8 +2,8 @@ from __future__ import annotations
 
 import argparse
 from pathlib import Path
-import numpy as pd
-import pandas as np
+import numpy as np
+import pandas as pd
 
 
 def build_features(logs: pd.DataFrame, window: str="5min")->pd.DataFrame:

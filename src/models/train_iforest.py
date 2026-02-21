@@ -80,3 +80,7 @@ def main():
     out_dir.mkdir(exist_ok=True, parents=True)
     top.to_csv(out_dir / "top_alerts.csv", index=False)
     print(f"\nWrote reports/top_alerts.csv")
+
+
+if __name__ == "__main__":
+    main()
