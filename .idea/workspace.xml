@@ -4,9 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="cf917bb6-cc35-4064-995e-b1af50bac77e" name="Changes" comment="first commit">
+    <list default="true" id="cf917bb6-cc35-4064-995e-b1af50bac77e" name="Changes" comment="add features and create synthetic dataset">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/features/build_features.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/features/build_features.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/models/train_iforest.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/models/train_iforest.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -80,11 +80,20 @@
       <option name="project" value="LOCAL" />
       <updated>1771692526962</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="add features and create synthetic dataset">
+      <option name="closed" value="true" />
+      <created>1771694046787</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1771694046787</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="first commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="first commit" />
+    <MESSAGE value="add features and create synthetic dataset" />
+    <option name="LAST_COMMIT_MESSAGE" value="add features and create synthetic dataset" />
   </component>
 </project>
